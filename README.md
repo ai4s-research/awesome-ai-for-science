@@ -101,6 +101,7 @@
 ### Poster Generation
 - [Paper2Poster](https://github.com/Paper2Poster/Paper2Poster) - Multi-agent system with Parser-Planner-Painter architecture converting `paper.pdf` to editable `poster.pptx`, outperforms GPT-4o with 87% fewer tokens
 - [mPLUG-PaperOwl](https://github.com/X-PLUG/mPLUG-DocOwl) - Multimodal LLM for scientific charts and diagrams understanding/generation
+- [VASP](https://github.com/WTHH031230/VASP) - Visual-anchored poster generation agent with Semantic-Geometric Decoupling: SemParser for lossless PDF figure/table extraction and VisComposer for DOM-verified layout synthesis, exporting print-ready PDF and editable PPTX, with drop-in agent skills for Claude Code/Codex/Cursor (arXiv 2611.36048, MIT, 2026)
 
 ### Slides & Presentation Generation
 - [Auto-Slides](https://auto-slides.github.io/) - Multi-agent academic paper to high-quality presentation slides with interactive refinement
