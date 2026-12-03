@@ -980,6 +980,7 @@
 - [Human Protein Atlas](https://www.proteinatlas.org/) - Protein expression data
 - [Chinese Medical Dataset](https://github.com/Mengqi97/chinese-medical-dataset) - Comprehensive collection of Chinese medical datasets for AI research
 - [Arc Virtual Cell Atlas](https://github.com/ArcInstitute/arc-virtual-cell-atlas) - Curated open dataset collection of 602M+ observational and perturbational single-cell profiles for accelerating virtual cell model creation, integrating Tahoe-100M and scBaseCount data with Google Cloud Marketplace distribution (Arc Institute, 2025-2026)
+- [Precedia](https://precedia.bio) - Free CC BY 4.0 dataset of nonclinical toxicology precedent from FDA and EMA reviews, with verbatim quotes.
 
 ### Chemistry & Materials
 - [Materials Project](https://next-gen.materialsproject.org/) - Computational materials database
