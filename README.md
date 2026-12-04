@@ -969,6 +969,7 @@
 ## 📈 Datasets & Benchmarks
 
 ### Multidisciplinary
+- [Buffio](https://buffio.com/data) - Sourced catalog of scientific discoveries made by AI systems
 - [Hugging Face Datasets](https://huggingface.co/datasets) - Comprehensive ML research datasets and scientific data collections
 - [Google Dataset Search](https://datasetsearch.research.google.com/) - Find scientific datasets
 
