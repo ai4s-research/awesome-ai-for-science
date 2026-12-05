@@ -789,6 +789,7 @@
 - [MatBench](https://github.com/materialsproject/matbench) - Materials informatics benchmark
 - [matminer (Computational Materials Science 2018)](https://github.com/hackingmaterials/matminer) - Data mining toolkit for materials science providing 100+ featurizers that translate crystal structures, compositions, and band structures into ML-ready descriptors, plus programmatic retrieval from Materials Project, AFLOW, and Citrination datasets; powers the MatBench ecosystem and hundreds of materials-informatics studies (Berkeley Lab / LBNL, 624+ stars, BSD-style LBNL license, actively maintained)
 - [Best of Atomistic Machine Learning](https://github.com/JuDFTteam/best-of-atomistic-machine-learning) - Curated list of atomistic ML projects for materials science
+- [Materials Simulation Skills](https://github.com/HeshamFS/materials-simulation-skills) - 24 Agent Skills and Python calculators for computational materials science, PDE numerics, V&V, ontologies, and HPC workflows (Apache 2.0)
 
 #### Chemical Synthesis
 - [AiZynthFinder](https://github.com/MolecularAI/aizynthfinder) - AstraZeneca's industrial-grade retrosynthetic planning tool using MCTS to recursively decompose molecules into purchasable precursors, with multi-step route scoring and support for custom one-step models (v4.0, 2024)
