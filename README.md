@@ -973,6 +973,7 @@
 ## 📈 Datasets & Benchmarks
 
 ### Multidisciplinary
+- [Buffio](https://huggingface.co/datasets/2XP/buffio-discoveries) - Open dataset linking AI-made scientific discoveries across disciplines to their primary sources
 - [Hugging Face Datasets](https://huggingface.co/datasets) - Comprehensive ML research datasets and scientific data collections
 - [Google Dataset Search](https://datasetsearch.research.google.com/) - Find scientific datasets
 
