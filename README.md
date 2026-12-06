@@ -789,7 +789,7 @@
 - [MatBench](https://github.com/materialsproject/matbench) - Materials informatics benchmark
 - [matminer (Computational Materials Science 2018)](https://github.com/hackingmaterials/matminer) - Data mining toolkit for materials science providing 100+ featurizers that translate crystal structures, compositions, and band structures into ML-ready descriptors, plus programmatic retrieval from Materials Project, AFLOW, and Citrination datasets; powers the MatBench ecosystem and hundreds of materials-informatics studies (Berkeley Lab / LBNL, 624+ stars, BSD-style LBNL license, actively maintained)
 - [Best of Atomistic Machine Learning](https://github.com/JuDFTteam/best-of-atomistic-machine-learning) - Curated list of atomistic ML projects for materials science
-- [Materials Simulation Skills](https://github.com/HeshamFS/materials-simulation-skills) - 24 Agent Skills and Python calculators for computational materials science, PDE numerics, V&V, ontologies, and HPC workflows (Apache 2.0)
+- [Materials Simulation Skills](https://github.com/HeshamFS/materials-simulation-skills) - 24 Agent Skills with tested Python calculators that give AI coding agents real expertise in computational materials science and numerical simulation: CFL/numerical-stability checks, solver selection, meshing, convergence diagnostics, verification & validation, FAIR data, materials ontologies, and HPC workflows; follows the open Agent Skills standard and works with Claude Code, Codex, Cursor, and 20+ agent tools, with PyPI package and CI (ICAMS, Ruhr-Universität Bochum, 96+ stars, Apache 2.0, 2025)
 
 #### Chemical Synthesis
 - [AiZynthFinder](https://github.com/MolecularAI/aizynthfinder) - AstraZeneca's industrial-grade retrosynthetic planning tool using MCTS to recursively decompose molecules into purchasable precursors, with multi-step route scoring and support for custom one-step models (v4.0, 2024)
@@ -973,7 +973,7 @@
 ## 📈 Datasets & Benchmarks
 
 ### Multidisciplinary
-- [Buffio](https://huggingface.co/datasets/2XP/buffio-discoveries) - Open dataset linking AI-made scientific discoveries across disciplines to their primary sources
+- [Buffio](https://huggingface.co/datasets/2XP/buffio-discoveries) - Open catalog of scientific discoveries made by AI systems, with 143 entries across nine fields (biology, chemistry, physics, mathematics, medicine, climate, astronomy, computing, earth science) each linking to its primary paper, preprint, or official announcement and carrying a filterable evidence status that distinguishes computational predictions from experimentally validated results; CSV/JSON with dataset card and citation files, versioned releases on Zenodo (CC BY 4.0, 2026)
 - [Hugging Face Datasets](https://huggingface.co/datasets) - Comprehensive ML research datasets and scientific data collections
 - [Google Dataset Search](https://datasetsearch.research.google.com/) - Find scientific datasets
 
