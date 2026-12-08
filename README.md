@@ -510,7 +510,7 @@
 - [Democratizing AI scientists using ToolUniverse](https://arxiv.org/abs/2509.23426) (2025.09) - Universal ecosystem for building AI scientists from any LLM with 600+ scientific tools
 - [TxAgent: An AI Agent for Therapeutic Reasoning Across a Universe of Tools](https://arxiv.org/abs/2503.10970) (2025.03) - AI agent achieving 92.1% accuracy in drug reasoning, outperforming GPT-4o by 25.8%
 - [Aviary: Training Language Agents on Challenging Scientific Tasks](https://arxiv.org/abs/2412.21154) (2024.12) - Language agent training framework for scientific discovery
-- [Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814) (2026.12) - Agentic model for science trained with RL on physicist-written physics research tasks, rewarded only by programmatic tests
+- [Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/abs/2612.07814) (2026.12) - Agentic model for science trained with RL from GLM-5.3-Flash on physicist-written physics research tasks rewarded only by programmatic tests, scoring 10.0% vs 4.8% pass@1 on Terminal-Bench-Science with most transfer gains landing outside physics
 - [Galactica: A Large Language Model for Science](https://arxiv.org/abs/2211.09085) (2022.11)
 
 ### 📈 Evaluation & Benchmarking
