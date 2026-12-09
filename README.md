@@ -345,6 +345,7 @@
 - [Academic Commercialization Agent](https://github.com/shuxiachai/academic-commercialization-agent) - Multi-agent pipeline that turns research papers into cited technology-readiness, patent-landscape, market, and risk screening reports for tech transfer; CrewAI + FastAPI with a reproducible benchmark and self-hostable web app (shuxiachai, 809+ stars, MIT, 2026)
 - [AgentReview](https://agentreview.github.io/) - LLM agents simulating academic peer review ecosystems
 - [LLM-Peer-Review](https://github.com/VijayGKR/LLM-Peer-Review) - Web application for LLM-assisted manuscript review and annotation
+- [PremiseCheck](https://github.com/OpenLAIR/PremiseCheck) - Framework and ReviewFact benchmark for fact-checking human and AI peer reviews across NLP, ML, and natural sciences
 
 ### Domain-Specific Research Agents
 - [Aletheia](https://arxiv.org/abs/2602.10177) - Google DeepMind's autonomous mathematics research agent powered by Gemini Deep Think, autonomously solving 4 open problems from 700 Erdős conjectures and generating complete research papers without human intervention (February 2026)
