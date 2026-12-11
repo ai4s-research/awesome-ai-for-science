@@ -1065,6 +1065,7 @@
 
 ## 🎓 Educational Resources
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 ### Courses & Tutorials
 - [AI for Everyone (Coursera)](https://www.coursera.org/learn/ai-for-everyone) - Basic AI concepts
 - [CS229 Machine Learning](https://cs229.stanford.edu/) - Stanford ML course
