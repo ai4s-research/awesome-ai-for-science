@@ -346,6 +346,7 @@
 - [Academic Commercialization Agent](https://github.com/shuxiachai/academic-commercialization-agent) - Multi-agent pipeline that turns research papers into cited technology-readiness, patent-landscape, market, and risk screening reports for tech transfer; CrewAI + FastAPI with a reproducible benchmark and self-hostable web app (shuxiachai, 809+ stars, MIT, 2026)
 - [AgentReview](https://agentreview.github.io/) - LLM agents simulating academic peer review ecosystems
 - [LLM-Peer-Review](https://github.com/VijayGKR/LLM-Peer-Review) - Web application for LLM-assisted manuscript review and annotation
+- [manuscript-skills](https://github.com/dna-seq/manuscript-skills) - Claude Code and Codex skills for pre-submission manuscript review, scored blind against real referee reports and retraction notices (DNA Seq, MIT License, 2026)
 - [PremiseCheck](https://github.com/OpenLAIR/PremiseCheck) - Fact-checking framework and ReviewFact benchmark for human and AI peer reviews: an LLM rewrites each review comment into explicit premises that a small open-weight decision model verifies against the paper, reaching GPT-5.5-level accuracy at roughly half the cost across 217 papers and 9,200+ expert-labeled review comments spanning NLP, machine learning, and the natural sciences (arXiv 2610.21046, OpenLAIR, MIT, 2026)
 
 ### Domain-Specific Research Agents
