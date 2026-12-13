@@ -122,6 +122,7 @@
 
 ### Figure & Illustration Generation
 - [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) - Automated academic illustration generation for AI scientists, converting research papers into publication-ready figures using VLMs and diffusion models with iterative refinement (PKU & Google Research, 6.2K+ stars, 2026)
+- [Mew Design](https://mew.design/create/ai-scientific-diagram-generator) - Chat-based AI design agent with Code Design structured layouts for drafting editable scientific diagrams, graphical abstracts, and research posters from uploaded PDFs or outlines (Web, Freemium; verify target journal GenAI policies before submission)
 
 ### Chart & Visualization Generation  
 *Note: For comprehensive chart understanding and code generation tools, see [📊 Chart Understanding & Generation](#-chart-understanding--generation) section*
