@@ -1071,6 +1071,7 @@
 
 ### Courses & Tutorials
 - [AI for Everyone (Coursera)](https://www.coursera.org/learn/ai-for-everyone) - Basic AI concepts
+- [AI Research Assistant Workflow 2026 (AI Workflows)](https://aiworkflows.tools/blog/ultimate-ai-research-assistant-workflow-2026) - Four-stage literature workflow comparing 7 AI research tools with December 2026 pricing and Nature/Elsevier disclosure rules
 - [CS229 Machine Learning](https://cs229.stanford.edu/) - Stanford ML course
 - [MIT 6.034 Artificial Intelligence](https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/) - AI fundamentals
 
