@@ -142,6 +142,7 @@
 - [PlotlyAI](https://plotly.com/ai/) - AI-powered data visualization and dashboard creation
 - [Flint (Microsoft)](https://github.com/microsoft/flint-chart) - Visualization intermediate language that lets AI agents create expressive, polished charts from simple, human-editable specs, compiling the same input to 30+ chart types across Vega-Lite, ECharts, and Chart.js with an MCP server for agent integration (1.9K+ stars, MIT License, 2026)
 
+- [SciPlot Studio](https://github.com/Dreamt-Deer-Waking-Fish/sciplot-studio) - Open-source zero-CDN browser workbench and MIT Python template starter for journal-calibrated (Nature, Science, Cell, IEEE, NeurIPS) 600 DPI editable vector Matplotlib/Seaborn figures with per-glyph CJK + Times New Roman font fallback (MIT License, 2026)
 ---
 
 ## 🔄 Paper-to-Code & Reproducibility
