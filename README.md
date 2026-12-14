@@ -171,6 +171,7 @@
 - [Docling (IBM, AAAI 2025)](https://research.ibm.com/publications/docling-an-efficient-open-source-toolkit-for-ai-driven-document-conversion) - Multi-format (PDF/DOCX/PPTX/HTML/Images) → structured data (Markdown/JSON) with layout reconstruction, table/formula recovery
 - [Nougat (Meta AI)](https://github.com/facebookresearch/nougat) - Neural optical understanding for academic documents, transforms scientific PDFs to Markdown with mathematical formula support
 - [olmOCR (AllenAI)](https://github.com/allenai/olmocr) - Toolkit for linearizing academic PDFs into LLM-ready text with high accuracy and structure preservation, optimized for scientific literature extraction
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Open-source (Apache-2.0) parser that turns PDFs, scans and photos into Markdown/JSON with a source box per block, read by a vision model you choose; 85.4 on olmOCR-bench
 - [PaddleOCR 3.0 (2024/2025)](https://github.com/PaddlePaddle/PaddleOCR) - Advanced OCR with PP-StructureV3 document parsing, 13% accuracy improvement, supports 80+ languages
 - [Unstructured](https://github.com/Unstructured-IO/unstructured) - Production-grade ETL for transforming complex documents into structured formats, with open-source API
 - [Marker](https://github.com/datalab-to/marker) - High-accuracy PDF→Markdown/JSON/HTML conversion, specialized for tables/formulas/code blocks with benchmark scripts
