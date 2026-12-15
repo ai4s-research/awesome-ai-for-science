@@ -112,6 +112,7 @@
 - [pdf2slides](https://github.com/ha0ranyu/pdf2slides) - Convert PDF files into editable slides with three lines of code
 - [SlideDeck AI](https://github.com/barun-saha/slide-deck-ai) - Co-create PowerPoint presentations with Generative AI from documents or topics
 - [AI Multi-Agent Presentation Builder](https://github.com/Azure-Samples/ai-multi-agent-presentation-builder) - Azure Semantic Kernel multi-agent PPT generation reference
+- [SlideMuse](https://github.com/helloo1568/slidemuse) - Agent skill for Codex, Claude Code, and WorkBuddy that turns papers, PDFs, and reports into visually unified image-based slide decks, then reconstructs them on demand into object-level editable PPTX with native text, tables, and charts plus independently replaceable image layers (325+ stars, MIT License, 2026)
 
 ### Video & Media Generation
 - [Paper2Video](https://github.com/showlab/Paper2Video) - First benchmark for automatic video generation from scientific papers (NeurIPS 2025)
