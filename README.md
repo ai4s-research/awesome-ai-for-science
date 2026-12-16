@@ -524,6 +524,7 @@
 - [Galactica: A Large Language Model for Science](https://arxiv.org/abs/2211.09085) (2022.11)
 
 ### 📈 Evaluation & Benchmarking
+- [ArchEval v1](https://github.com/billwang485/ArchEval-Bench) - 15 open-ended computer architecture design tasks for AI agents, with local development in Harbor and separate evaluation on held-out workloads.
 - [ScienceAgentBench (ICLR 2025)](https://github.com/OSU-NLP-Group/ScienceAgentBench) - 102 executable tasks from 44 peer-reviewed papers across 4 disciplines with containerized evaluation
 - [Scientist-Bench](https://github.com/HKUDS/AI-Researcher) - Comprehensive benchmark for comparing LLM Agent-generated research outcomes with high-quality scientific work
 - [SciTrust: Evaluating the Trustworthiness of Large Language Models for Science](https://impact.ornl.gov/en/publications/scitrust-evaluating-the-trustworthiness-of-large-language-models-) (2024) - Scientific LLM trustworthiness evaluation framework
