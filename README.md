@@ -63,6 +63,7 @@
 ## 🧪 AI Tools for Research
 
 ### Literature & Knowledge Management
+- [SciLineage](https://github.com/Hoyant-Su/SciLineage) - Structural framework for macro frontier white-space discovery ahead of citation lag and verbatim-verified living domain genealogies ([Paper](https://arxiv.org/abs/2612.24627))
 - [Semantic Scholar](https://www.semanticscholar.org/) - AI-powered academic search (Allen AI)
 - [arXiv](https://arxiv.org/) - Open-access repository of electronic preprints and postprints
 - [OpenAlex](https://openalex.org/) - Open catalog of scholarly papers and authors
