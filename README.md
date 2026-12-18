@@ -531,6 +531,7 @@
 - [SciTrust: Evaluating the Trustworthiness of Large Language Models for Science](https://impact.ornl.gov/en/publications/scitrust-evaluating-the-trustworthiness-of-large-language-models-) (2024) - Scientific LLM trustworthiness evaluation framework
 - [SciBench: Evaluating College-Level Scientific Problem-Solving Abilities](https://arxiv.org/abs/2307.10635) (2023) - Scientific reasoning benchmarks
 - [ChartCoder Evaluation](https://aclanthology.org/2025.acl-long.363/) - Chart-to-code generation benchmarks
+- [The Asymmetric Burden of Proof: LLMs Show a Null-Result Asymmetry in a Matched-Vignette Benchmark](https://doi.org/10.5281/zenodo.18867694) (2026.03) - Four matched synthetic vignette pairs test how models weigh positive and null scientific findings
 
 ---
 
