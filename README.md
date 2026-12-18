@@ -94,6 +94,7 @@
 - [SciAgent-Skills](https://github.com/jaechang-hits/SciAgent-Skills) - 197 bioinformatics and life science skills for Claude Code and AI agents, achieving 92.0% accuracy on BixBench. Covers RNA-seq, single-cell analysis, drug discovery, proteomics, and more. Powers OmicsHorizon (195+ stars, 2026)
 - [Medical Research Skills](https://github.com/aipoch/medical-research-skills) - Curated library of 550+ medical research agent skills spanning evidence insights, protocol design, omics/clinical data analysis, and academic writing; each skill is reviewed through MedSkillAudit and compatible with Claude Code, Codex, Open Code, OpenClaw, and SKILL.md-compatible agents (AIPOCH, 1.2K+ stars, MIT License, 2026)
 - [bioSkills](https://github.com/GPTomics/bioSkills) - Collection of SKILLS.md guiding AI coding agents (Claude Code, OpenAI Codex, Google Gemini, OpenCode, OpenClaw) through common bioinformatics workflows from basic sequence manipulation to advanced analyses such as single-cell RNA-seq and population genetics; evaluated on the Bio-Task Bench dataset (GPTomics, 969+ stars, MIT License, 2026)
+- [SciForge](https://github.com/shobhitvats/sciforge) - Local-first, zero-login reproducible scientific workbench spanning Computational Biology, Chemistry, Physics, Materials Science, and Data Science with 16 benchmarked engines (157/157 Level-4 suites), 0-token local capability graph routing (0.054 ms), optional Ollama/BYOK AI, and automatic Workflow Run RO-Crate (WRROC 1.1) provenance (Apache-2.0, Linux/macOS/Windows/Docker)
 
 ---
 
