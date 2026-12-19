@@ -998,6 +998,7 @@
 ## 📈 Datasets & Benchmarks
 
 ### Multidisciplinary
+- [Barometric Pressure Volatility Dataset](https://github.com/StoicEnso/barometric-pressure-volatility-dataset) - Fifteen-city barometric pressure drop velocity, 6-hourly MSL timelines, and ISA baseline CSV (CC BY 4.0)
 - [Buffio](https://huggingface.co/datasets/2XP/buffio-discoveries) - Open catalog of scientific discoveries made by AI systems, with 143 entries across nine fields (biology, chemistry, physics, mathematics, medicine, climate, astronomy, computing, earth science) each linking to its primary paper, preprint, or official announcement and carrying a filterable evidence status that distinguishes computational predictions from experimentally validated results; CSV/JSON with dataset card and citation files, versioned releases on Zenodo (CC BY 4.0, 2026)
 - [Hugging Face Datasets](https://huggingface.co/datasets) - Comprehensive ML research datasets and scientific data collections
 - [Google Dataset Search](https://datasetsearch.research.google.com/) - Find scientific datasets
