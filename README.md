@@ -194,6 +194,7 @@
 - [scispacy (AllenAI)](https://github.com/allenai/scispacy) - Full spaCy pipeline and models for scientific/biomedical documents, enabling named entity recognition, abbreviation resolution, and UMLS linking for scientific literature mining (1.9K+ stars, Apache 2.0)
 
 ### Scientific Literature RAG & Analysis
+- [OpiCalc Research](https://www.opicalc.com/research) - Biomedical research workspace with AI-assisted PDF chat and tools for planning research studies; workspace access may require an account.
 - [PaperFold](https://github.com/chenxiachan/paperfold) - ArXiv reader with five-level semantic zoom from overview down to verbatim excerpts, AI summaries, and paragraph-linked answers, folding papers, web pages, files, and AI replies into structured levels of detail (781+ stars, Apache 2.0, 2026)
 - [PaperQA2](https://github.com/future-house/paper-qa) - High-accuracy RAG for scientific PDFs with citation support, agentic RAG, and contradiction detection
 - [OpenScholar](https://github.com/AkariAsai/OpenScholar) - Retrieval-augmented LM synthesizing scientific literature from 45M papers with human-expert-level citation accuracy, outperforming GPT-4o by 5% on ScholarQABench (Nature 2026, UW & Ai2)
