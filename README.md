@@ -206,6 +206,7 @@
 ## 🧰 Research Workbench & Plugins
 
 ### Interactive Research Environments
+- [SciPocket](https://scipocket.app/en) - AI research assistant for medical and clinical research, with literature search and designed to support analysis and figures.
 - [BrainPilot](https://github.com/NeuroAIHub/BrainPilot) - Open-source multi-agent research platform for brain science where a coordinating PI agent directs specialist agents across literature research, study design, coding, data analysis, writing, and audit, with configurable model providers, extensible skills and tools, human oversight, and an inspectable Graph of Trace; self-hostable with optional hosted cloud (NeuroAIHub, 1.1K+ stars, AGPL-3.0, 2026)
 - [Jupyter AI (JupyterLab Extension)](https://github.com/jupyterlab/jupyter-ai) - Official Jupyter extension with `%%ai` magic commands and sidebar chat assistant, connecting multiple model providers and local inference
 - [Notebook Intelligence (NBI)](https://github.com/notebook-intelligence/notebook-intelligence) - AI coding assistant for JupyterLab with agent mode, supporting arbitrary LLM providers (2025+)
