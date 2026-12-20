@@ -1011,6 +1011,7 @@
 - [Human Protein Atlas](https://www.proteinatlas.org/) - Protein expression data
 - [Chinese Medical Dataset](https://github.com/Mengqi97/chinese-medical-dataset) - Comprehensive collection of Chinese medical datasets for AI research
 - [Arc Virtual Cell Atlas](https://github.com/ArcInstitute/arc-virtual-cell-atlas) - Curated open dataset collection of 602M+ observational and perturbational single-cell profiles for accelerating virtual cell model creation, integrating Tahoe-100M and scBaseCount data with Google Cloud Marketplace distribution (Arc Institute, 2025-2026)
+- [Lab Validation Requests](https://github.com/founden-bot/lab-validation-requests) - Open catalog of published computational biology predictions (AlphaFold3 models, deep-learning affinity predictions, molecular dynamics mechanisms) whose own authors state they still need wet-lab validation, each with the authors' quoted sentence, DOI and the lab work required, alongside US core facilities that accept outside projects; every row is verified against the paper's PubMed Central full text or the facility's official page and refreshed daily, JSON/CSV (Labweave, CC BY 4.0, 2026)
 
 ### Chemistry & Materials
 - [Materials Project](https://next-gen.materialsproject.org/) - Computational materials database
