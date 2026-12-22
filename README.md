@@ -937,6 +937,7 @@
 
 #### Social Science Research & Simulation
 - [AgentSociety](https://github.com/tsinghua-fib-lab/AgentSociety) - Modern LLM-native agent simulation platform for social science research and experimental design, providing a flexible framework for creating and managing intelligent agents in simulated environments (Tsinghua FIB Lab, 984+ stars, 2025)
+- [AU Compliance MCP](https://github.com/jeremy665/au-compliance-mcp) - Lets research agents compare Australian business counts and survival rates by state using ABS data.
 - [OASIS (NeurIPS 2024)](https://github.com/camel-ai/oasis) - Scalable open-source social-media simulator incorporating LLM agents that realistically mimic up to one million users on Twitter-like and Reddit-like platforms, designed to study information spread, group polarization, herd behavior, and emergent collective dynamics; released interaction datasets and parallel simulation support on a single GPU (CAMEL-AI, 5.4K+ stars, Apache 2.0, actively maintained)
 - [Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) - Curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines, enabling reproducible social science research with AI agents (Stanford REAP & CoPaper.AI, 3K+ stars, 2026)
 - [EDSL](https://github.com/expectedparrot/edsl) - Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs (460+ stars, 2024)
