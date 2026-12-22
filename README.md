@@ -181,6 +181,7 @@
 - [S2ORC doc2json (AllenAI)](https://github.com/allenai/s2orc-doc2json) - Large-scale PDF/LaTeX/JATS parsing to standardized JSON for millions of papers
 - [GROBID](https://github.com/kermitt2/grobid) - Machine learning software for extracting structured metadata from scholarly documents
 - [Science-Parse / SPv2 (AllenAI)](https://github.com/allenai/science-parse) - Parse scientific papers to structured fields (title/author/sections/references)
+- [Office & PDF Local Fidelity and Redaction Hygiene Benchmark](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) - MIT-licensed deterministic 25-fixture diagnostic corpus (8 PDF + 17 DOCX/XLSX/PPTX) and zero-dependency Python 3.10+ CLI auditor for verifying PDF redaction hygiene (/CropBox hidden margins, black-rectangle overlay leaks vs. true byte removal, unflattened AcroForm, XMP metadata) and OOXML structural round-trip fidelity with optional qpdf, pdftotext, Ghostscript, and headless LibreOffice cross-checks.
 
 ### Production Pipelines & Data Preparation
 - [IBM Data Prep Kit: PDF→Parquet](https://ibm.github.io/data-prep-kit/transforms/language/pdf2parquet/) - Large-scale scientific document ingestion pipeline with optimization configurations
