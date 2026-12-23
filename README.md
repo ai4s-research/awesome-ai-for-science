@@ -140,7 +140,7 @@
 ### Scientific Visualization Tools
 - [Chat2Plot](https://github.com/nyanp/chat2plot) - Secure text-to-visualization through standardized chart specifications
 - [AutoViz](https://github.com/AutoViML/AutoViz) - Automated data visualization with minimal code
-- [Origin MCP](https://github.com/Ge-Shun/origin-mcp) - Lets AI assistants fit experimental data and create editable scientific plots in a licensed installation of Origin or OriginPro on Windows
+- [Origin MCP](https://github.com/Ge-Shun/origin-mcp) - Local MCP server that lets AI assistants drive a licensed Origin/OriginPro installation on Windows via COM automation: weighted curve fitting with measurement-uncertainty columns, journal-width plot export, and retention of the editable Origin project for reproducible figure iteration (192+ stars, MIT License, actively maintained, 2026)
 - [PlotlyAI](https://plotly.com/ai/) - AI-powered data visualization and dashboard creation
 - [Flint (Microsoft)](https://github.com/microsoft/flint-chart) - Visualization intermediate language that lets AI agents create expressive, polished charts from simple, human-editable specs, compiling the same input to 30+ chart types across Vega-Lite, ECharts, and Chart.js with an MCP server for agent integration (1.9K+ stars, MIT License, 2026)
 
