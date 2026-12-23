@@ -241,6 +241,7 @@
 - [PapersGPT for Zotero](https://github.com/papersgpt/papersgpt-for-zotero) - Multi-PDF conversation, retrieval, and citation in Zotero with commercial/local models (Ollama), MCP support
 - [Zotero-GPT (MuiseDestiny)](https://github.com/MuiseDestiny/zotero-gpt) - Classic open-source plugin for document Q&A and summarization within Zotero
 - [Better BibTeX for Zotero](https://retorque.re/zotero-better-bibtex/) - Enhanced citation key management and LaTeX integration
+- [cs-bibtex-venue-check](https://github.com/Simon-byte-png/cs-bibtex-venue-check) - Zero-dependency CLI, GitHub Actions linter, and offline browser tool that repairs BibTeX syntax bugs and verifies entries against 62 canonical CS/AI top venues while flagging arXiv preprints and non-archival workshops (MIT License, 2026)
 
 ### Scientific Writing & Collaboration
 - [Notion AI](https://www.notion.so/product/ai) - AI-powered research note-taking and knowledge management
