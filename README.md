@@ -76,6 +76,7 @@
 - [SummarizePaper](https://github.com/summarizepaper/summarizepaper) - Open-source site summarizing arXiv, bioRxiv and medRxiv papers, with paper Q&A, daily field alerts and reference checking (317+ stars, MIT License, 2023)
 - [Paper Radar](https://github.com/Eliot5566/JEV-Paper-Radar) - Scores every new arXiv, bioRxiv/medRxiv and PubMed paper against plain-English research interests and publishes a daily ranked reading list with HTML/CSV/JSON export and RSS feed; includes a Claude skill and a systematic-review screening mode benchmarked on 12 Cochrane reviews from CLEF TAR 2019 (47+ stars, MIT License, 2026)
 - [Knovum](https://github.com/madebyzan/knovum) - Local-first research workspace keeping notes, PDFs and recordings together, with answers citing the exact page, paragraph or timestamp and citations marked stale when a source is edited (MIT License, 2026)
+- [THE EYE](https://app.anagumai.com) - Source-verified research workspace with page-level PDF citation receipts, evidence matrices, and prompt-built workspace apps
 
 ### Data Analysis & Visualization
 - [PandasAI](https://github.com/Sinaptik-AI/pandas-ai) - Conversational data analysis using natural language
