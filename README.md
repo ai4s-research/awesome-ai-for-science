@@ -186,6 +186,7 @@
 ### Production Pipelines & Data Preparation
 - [IBM Data Prep Kit: PDF→Parquet](https://ibm.github.io/data-prep-kit/transforms/language/pdf2parquet/) - Large-scale scientific document ingestion pipeline with optimization configurations
 - [Mozilla document-to-markdown](https://github.com/mozilla-ai/document-to-markdown) - Docling-powered parsing with UI/CLI demonstration for rapid prototyping
+- [MartLLM](https://martllm.com/docs/mcp) - Model marketplace MCP tools that quote a request's price before it runs, covering 1,462 models
 
 ### Figure & Table Extraction
 - [PDFFigures2](https://github.com/allenai/pdffigures2) - Extract figures, tables, captions, and section titles from scholarly PDFs
