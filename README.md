@@ -183,6 +183,7 @@
 - [S2ORC doc2json (AllenAI)](https://github.com/allenai/s2orc-doc2json) - Large-scale PDF/LaTeX/JATS parsing to standardized JSON for millions of papers
 - [GROBID](https://github.com/kermitt2/grobid) - Machine learning software for extracting structured metadata from scholarly documents
 - [Science-Parse / SPv2 (AllenAI)](https://github.com/allenai/science-parse) - Parse scientific papers to structured fields (title/author/sections/references)
+- [OmniDoc](https://omnidoc.top/) - Layout-preserving AI document translation and Markdown/JSON extraction across 200+ languages (PDF, Word, PPTX, Excel, EPUB, LaTeX), keeping tables and math formulas intact; includes free offline desktop editors (pure-Rust PDF engine), Python/Rust SDKs, and a 44-tool MCP server ([docs](https://docs.omnidoc.top/en/)).
 
 ### Production Pipelines & Data Preparation
 - [IBM Data Prep Kit: PDF→Parquet](https://ibm.github.io/data-prep-kit/transforms/language/pdf2parquet/) - Large-scale scientific document ingestion pipeline with optimization configurations
