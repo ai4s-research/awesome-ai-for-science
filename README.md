@@ -125,6 +125,7 @@
 
 ### Figure & Illustration Generation
 - [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) - Automated academic illustration generation for AI scientists, converting research papers into publication-ready figures using VLMs and diffusion models with iterative refinement (PKU & Google Research, 6.2K+ stars, 2026)
+- [Tuyan](https://github.com/yrjmdqmmx/Tuyan) - Open-source scientific diagram workspace separating image generation (PNG) and editable SVG vector workflows across 92 figure types, with native editable PPTX/PDF/EPS/600-DPI export, 60 advisory journal preflight checks, an offline agent skill ([Tuyan-Skill](https://github.com/yrjmdqmmx/Tuyan-Skill)), a read-only MCP server ([Tuyan-MCP](https://github.com/yrjmdqmmx/Tuyan-MCP)), and a hosted global instance at [tuyanlab.com](https://tuyanlab.com/) (Apache-2.0, 2026)
 
 ### Chart & Visualization Generation  
 *Note: For comprehensive chart understanding and code generation tools, see [📊 Chart Understanding & Generation](#-chart-understanding--generation) section*
@@ -145,6 +146,7 @@
 - [Origin MCP](https://github.com/Ge-Shun/origin-mcp) - Local MCP server that lets AI assistants drive a licensed Origin/OriginPro installation on Windows via COM automation: weighted curve fitting with measurement-uncertainty columns, journal-width plot export, and retention of the editable Origin project for reproducible figure iteration (192+ stars, MIT License, actively maintained, 2026)
 - [PlotlyAI](https://plotly.com/ai/) - AI-powered data visualization and dashboard creation
 - [Flint (Microsoft)](https://github.com/microsoft/flint-chart) - Visualization intermediate language that lets AI agents create expressive, polished charts from simple, human-editable specs, compiling the same input to 30+ chart types across Vega-Lite, ECharts, and Chart.js with an MCP server for agent integration (1.9K+ stars, MIT License, 2026)
+- [OpenAcad](https://github.com/yrjmdqmmx/OpenAcad) - Free, no-login open-source workspace for reproducible scientific statistical plots with 55 editable academic templates, CSV/TSV/Excel import, Python/R statistical backends, and vector export, hosted at [openacad.xyz](https://openacad.xyz/) (Apache-2.0, 2026)
 
 ---
 
