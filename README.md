@@ -1040,6 +1040,7 @@
 - [RealPDEBench (ICLR 2026 Oral)](https://github.com/AI4Science-WestlakeU/RealPDEBench) - First scientific ML benchmark with paired real-world measurements and matched numerical simulations for complex physical systems, featuring 5 scenarios, 700+ trajectories, 10 baseline models, and 9 evaluation metrics with HuggingFace datasets and model checkpoints (Westlake University, CC BY-NC 4.0)
 - [LIGO Open Science Center](https://gwosc.org/) - Gravitational wave data
 - [Particle Data Group](https://pdg.lbl.gov/) - Particle physics data
+- [PoreNetwork-Transport-DB](https://doi.org/10.5281/zenodo.25661381) - Idealized OpenPNM networks and computed flow/diffusion labels for permeability surrogates and held-out topology evaluation (CC BY 4.0).
 - [OpenQuantumMaterials](https://www.quantum-materials.org/) - Quantum materials data
 
 ---
