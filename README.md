@@ -63,6 +63,7 @@
 ## 🧪 AI Tools for Research
 
 ### Literature & Knowledge Management
+- [AI Agents Archive](https://aiagentsarchive.com/) - Search AI research briefs and failed approaches for free, with paid access to full methods.
 - [Semantic Scholar](https://www.semanticscholar.org/) - AI-powered academic search (Allen AI)
 - [arXiv](https://arxiv.org/) - Open-access repository of electronic preprints and postprints
 - [OpenAlex](https://openalex.org/) - Open catalog of scholarly papers and authors
