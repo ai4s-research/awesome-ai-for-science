@@ -79,6 +79,8 @@
 - [Knovum](https://github.com/madebyzan/knovum) - Local-first research workspace keeping notes, PDFs and recordings together, with answers citing the exact page, paragraph or timestamp and citations marked stale when a source is edited (MIT License, 2026)
 - [paper-research](https://github.com/justluan1/paper-research) - Zero-dependency Python 3.10+ stdlib CLI and SKILL.md workflow for real paper discovery (arXiv, OpenAlex, Crossref, OpenReview, Europe PMC), 1–3 hop citation snowballing, retraction detection, verified 7-column gap-mapping reports, and BibTeX/RIS/CSV/PRISMA 2020 exports with deterministic draft citation checks and 96 offline unit tests in CI (3+ stars, MIT License, 2026)
 
+- [Frontier Research MCP](https://github.com/founden-bot/frontierresearch-mcp) - Read-only Streamable HTTP MCP server (Official MCP Registry `co.frontierresearch/frontier` v1.27.0, 30 tools, no API key) and [open breakthrough index](https://frontierresearch.co/breakthroughs) for auditing scientific claims against independent lab replication, contradicting studies, PubMed formal comments, Crossref/Retraction Watch notices, USPTO PatentsView patent citations, and grant prior-work independence (OpenAlex, Crossref, PubMed/Europe PMC, Semantic Scholar, CC BY 4.0 / MIT, 2026)
+
 ### Data Analysis & Visualization
 - [PandasAI](https://github.com/Sinaptik-AI/pandas-ai) - Conversational data analysis using natural language
 - [DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze) - First agentic LLM for autonomous data science with end-to-end pipeline from data to analyst-grade reports
