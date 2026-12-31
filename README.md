@@ -1041,6 +1041,7 @@
 ### Physics
 - [The Well](https://github.com/PolymathicAI/the_well) - 15TB collection of 16 large-scale numerical simulation datasets spanning fluid dynamics, MHD, astrophysics, biological systems, and acoustic scattering, with unified PyTorch dataloaders and benchmarks for training foundation models on physical sciences (Polymathic AI, NeurIPS 2024)
 - [RealPDEBench (ICLR 2026 Oral)](https://github.com/AI4Science-WestlakeU/RealPDEBench) - First scientific ML benchmark with paired real-world measurements and matched numerical simulations for complex physical systems, featuring 5 scenarios, 700+ trajectories, 10 baseline models, and 9 evaluation metrics with HuggingFace datasets and model checkpoints (Westlake University, CC BY-NC 4.0)
+- [PoreNetwork-Transport-DB](https://doi.org/10.5281/zenodo.25661381) - Open benchmark of 636 stochastic OpenPNM pore networks plus 36 controls with 3,638 Stokes-flow and Fickian-diffusion simulations (retaining 394 zero-throughflow cases), 26,712 frozen surrogate predictions, and pre-registered topology, percolation, and size-shift evaluation splits for permeability and diffusivity surrogate modeling; computed idealized network labels with provenance manifest and data dictionary, not measured rock-core data (Junbo Tong, CC BY 4.0, 2026)
 - [LIGO Open Science Center](https://gwosc.org/) - Gravitational wave data
 - [Particle Data Group](https://pdg.lbl.gov/) - Particle physics data
 - [OpenQuantumMaterials](https://www.quantum-materials.org/) - Quantum materials data
