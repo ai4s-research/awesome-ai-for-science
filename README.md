@@ -78,6 +78,7 @@
 - [Paper Radar](https://github.com/Eliot5566/JEV-Paper-Radar) - Scores every new arXiv, bioRxiv/medRxiv and PubMed paper against plain-English research interests and publishes a daily ranked reading list with HTML/CSV/JSON export and RSS feed; includes a Claude skill and a systematic-review screening mode benchmarked on 12 Cochrane reviews from CLEF TAR 2019 (47+ stars, MIT License, 2026)
 - [Knovum](https://github.com/madebyzan/knovum) - Local-first research workspace keeping notes, PDFs and recordings together, with answers citing the exact page, paragraph or timestamp and citations marked stale when a source is edited (MIT License, 2026)
 - [paper-research](https://github.com/justluan1/paper-research) - Zero-dependency Python 3.10+ stdlib CLI and SKILL.md workflow for real paper discovery (arXiv, OpenAlex, Crossref, OpenReview, Europe PMC), 1–3 hop citation snowballing, retraction detection, verified 7-column gap-mapping reports, and BibTeX/RIS/CSV/PRISMA 2020 exports with deterministic draft citation checks and 96 offline unit tests in CI (3+ stars, MIT License, 2026)
+- [Scholarly Research](https://github.com/FuelMyAgent/scholarly-research) - Agent skills for paper search, DOI citation counts and cited literature overviews, through paid Apify Actors (MIT License, 2026)
 
 ### Data Analysis & Visualization
 - [PandasAI](https://github.com/Sinaptik-AI/pandas-ai) - Conversational data analysis using natural language
