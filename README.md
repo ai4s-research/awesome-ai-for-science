@@ -125,6 +125,7 @@
 
 ### Figure & Illustration Generation
 - [PaperBanana](https://github.com/dwzhu-pku/PaperBanana) - Automated academic illustration generation for AI scientists, converting research papers into publication-ready figures using VLMs and diffusion models with iterative refinement (PKU & Google Research, 6.2K+ stars, 2026)
+- [Iris](https://github.com/JLSteenwyk/iris) - Collection of 17 open-source scientific visualization agent skills (backed by 28 local Python scripts and 14 test suites) for Claude Code, Codex, Cursor, and 70+ compatible clients, covering data-driven plotting, graphical abstracts, schematics, and graphical redesigns of Cell/Nature/Science panels with numerical checks; includes journal presets, colorblind-accessibility audits, and persistent per-lab figure-style memory with explicit review and forgetting (313+ stars, MIT License, 2026)
 
 ### Chart & Visualization Generation  
 *Note: For comprehensive chart understanding and code generation tools, see [📊 Chart Understanding & Generation](#-chart-understanding--generation) section*
